@@ -1,51 +1,79 @@
-<div align="center">
+# 🎮 Zentrum — Arcade Games
 
-# ⚡ VOID HUNTER
+A collection of browser-based arcade games built with HTML, CSS, and JavaScript. Play, compete for high scores, and enjoy a futuristic arcade experience.
 
-**A high-contrast, neon arcade survival game built with HTML5 Canvas & Vanilla JavaScript.**
+<p align="center">
+  <a href="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/">
+    <img src="https://img.shields.io/badge/▶_PLAY_NOW-00D9FF?style=for-the-badge&logoColor=white" alt="Play Now"/>
+  </a>
+</p>
 
-[![Play Live](https://img.shields.io/badge/PLAY%20LIVE-39ff14?style=for-the-badge&logo=githubpages&logoColor=070312)](https://argha2007.github.io/void-hunter/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/argha2007/void-hunter)
-[![CSS3](https://img.shields.io/badge/CSS3-7C3AED?style=for-the-badge&logo=css3&logoColor=white)](https://github.com/argha2007/void-hunter)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=070312)](https://github.com/argha2007/void-hunter)
+## 🕹️ Games
 
-<br/>
+### 1. Neon Bounce
+Break energy bricks, collect power-ups, and chase your highest score.
 
-**[ Launch Game → ](https://argha2007.github.io/void-hunter/)**
+- Multiple ball styles
+- Different difficulty levels
+- Customizable arena themes
+- Power-ups and score tracking
+- Keyboard, mouse, and touch controls
+
+### 2. Void Hunter
+Explore the void, collect glowing green cores, build combos, and dodge dangerous hazards.
+
+- Multiple ship options
+- Adjustable ship speed
+- Combo and score system
+- Shield power-ups
+- Keyboard, mouse, and touch controls
+
+## 📂 Project Structure
+
+```text
+zentrum-arcade/
+│
+├── index.html
+├── neon-bounce.html
+├── void-hunter.html
+└── README.md
+```
+
+## 🎯 Controls
+
+| Action | Controls |
+|---|---|
+| Move | Mouse / WASD / Arrow Keys |
+| Launch | Click / Space |
+| Pause | P / Esc |
+| Touch | Drag to move |
+
+*Controls may vary between games.*
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Canvas API
+
+## 💻 Run Locally
+
+1. Download the project files.
+2. Keep all three HTML files in the same folder.
+3. Open `index.html` in your browser.
+4. Choose a game and enjoy!
+
+## 👨‍💻 Developer
+
+**Argha Ghosh**
+
+BSCSE Student · Game Developer
+
+Built as a personal game development project exploring programming, game logic, and interactive design.
 
 ---
 
-</div>
+⭐ If you enjoy these games, consider starring this repository!
 
-## ✨ Highlights
-
-* **Neon Void Visuals:** Drifting starfield parallax, deep purple/black glassmorphic HUD, particle bursts, and dynamic screen shake.
-* **Escalating Arcade Loop:** Harvest crystalline **green cores** to build a combo multiplier up to **`x8`** while evading spinning **gold void hazards**.
-* **Procedural Web Audio:** Built-in synthesized sound effects for pickups, combos, and collisions—with a one-click **SFX toggle** and zero external audio files.
-* **Instant High Scores:** Your personal best persists automatically in your browser using `localStorage`.
-
----
-
-## 🎮 Controls
-
-| Action | Input |
-| :--- | :--- |
-| **Move Hunter** | `W` `A` `S` `D` · `Arrow Keys` · `Mouse` |
-| **Toggle Sound** | Click **`SFX: ON / OFF`** in the top-right HUD |
-| **Restart** | Click **`Play Again`** on the Game Over screen |
-
----
-
-## Scoring & Mechanics
-
-* **Green Cores:** Grant **`10 × Combo`** points and refill the combo decay bar.
-* **Combo Multiplier:** Chains up to **`x8`** if you keep collecting before the bar empties.
-* **Gold Hazards:** Spawn rate and speed scale continuously with your score.
-
----
-
-## 🚀 Run Locally
-
-```bash
-git clone [https://github.com/argha2007/void-hunter.git](https://github.com/argha2007/void-hunter.git)
-cd void-hunter
+**Made with passion for gaming and coding.**
