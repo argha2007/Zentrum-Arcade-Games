@@ -1,91 +1,115 @@
-# 🎮 Zentrum — Arcade Games
+# 🎮 Zentrum — Arcade Gaming Platform
 
-**Made by Zentrum Development Studio**
+<p align="center">
+  <img src="assets/game-logo.png" alt="Zentrum Gaming Logo" width="220">
+</p>
 
-*One platform. Multiple games. Endless challenges.*
+<p align="center">
+  <strong>ONE PLATFORM. MULTIPLE GAMES. ENDLESS CHALLENGES.</strong>
+</p>
 
-A browser-based arcade gaming platform by Zentrum featuring original games, interactive gameplay, customizable settings and high-score challenges. Built with HTML, CSS and JavaScript.
+<p align="center">
+  A growing collection of browser-based arcade games.
+</p>
 
-## 🏠 Home Page
+<p align="center">
+  <a href="https://argha2007.github.io/Zentrum-Arcade-Games/">
+    <img src="https://img.shields.io/badge/▶_PLAY_NOW-00D9FF?style=for-the-badge" alt="Play Now">
+  </a>
+  <a href="https://github.com/argha2007/Zentrum-Arcade-Games">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+</p>
 
-- A central arcade homepage featuring all available games.
-- Individual game cards with descriptions and Play buttons.
-- Easy navigation between games.
-- A clean, modern gaming interface.
-- More games can be added as the arcade grows.
+---
 
-## 🧱 Neon Bounce
+## 🏠 About Zentrum
 
-Break the bricks. Catch power-ups. Beat your high score.
+**Zentrum** is a personal arcade gaming project featuring original browser-based games built with HTML, CSS, and JavaScript.
 
-- Classic brick-breaking arcade gameplay.
-- Multiple ball styles and arena themes.
-- Five starting level options.
-- Three difficulty settings.
-- Falling power-ups and score tracking.
+The platform brings multiple gaming experiences together in one place, with unique gameplay, customizable settings, score tracking, and more.
+
+The game collection will continue to expand with new games and experiences.
+
+## 🕹️ Available Games
+
+### 01. 🧱 Neon Bounce
+
+An exciting brick-breaking arcade game. Break energy bricks, collect power-ups, and chase your highest score.
+
+**Features:**
+- Multiple ball styles.
+- Different difficulty levels.
+- Customizable arena themes.
+- Power-ups and score tracking.
+- Starting level selection.
 - Sound and visual settings.
-- Mouse, keyboard and touch controls.
 
-## 🌌 Void Hunter
+<p align="center">
+  <a href="https://argha2007.github.io/Zentrum-Arcade-Games/neon-bounce.html">
+    <img src="https://img.shields.io/badge/▶_PLAY_NEON_BOUNCE-00D9FF?style=for-the-badge" alt="Play Neon Bounce">
+  </a>
+</p>
 
-Collect glowing green cores, build combos and survive the void.
+### 02. 🌌 Void Hunter
 
-- Fast-paced arcade survival gameplay.
+Enter the void, collect glowing green cores, build combos, and avoid dangerous hazards.
+
+**Features:**
 - Multiple ship options.
 - Adjustable ship speed.
-- Combo and score system.
-- Green core collection and gold hazards.
-- Shield power-ups.
-- Sound and glow effect settings.
-- Keyboard, mouse and touch controls.
-
-## ✨ What's New
-
-### Across the Arcade
-
-- Zentrum branding and unified arcade identity.
-- Dedicated homepage for game selection.
-- Individual HTML files for each game.
-- Responsive interface for different screen sizes.
-- Independent gameplay experiences.
-- More games planned for future releases.
-
-### Neon Bounce
-
-- Customizable ball styles.
-- Multiple arena themes.
-- Adjustable difficulty and starting levels.
-- Power-ups and high-score tracking.
-- Dedicated settings menu.
-
-### Void Hunter
-
-- Ship selection and speed customization.
 - Combo-based scoring.
-- Green core collection mechanics.
+- Green core collection.
 - Gold hazard avoidance.
-- Dedicated settings menu.
+- Shield power-ups.
+- Sound and glow settings.
 
-## 🚀 Play Online
+<p align="center">
+  <a href="https://argha2007.github.io/Zentrum-Arcade-Games/void-hunter.html">
+    <img src="https://img.shields.io/badge/▶_PLAY_VOID_HUNTER-8B5CF6?style=for-the-badge" alt="Play Void Hunter">
+  </a>
+</p>
 
-- **[Zentrum Arcade — Homepage](https://argha2007.github.io/Zentrum-Arcade-Games/)**
-- **[Neon Bounce](https://argha2007.github.io/Zentrum-Arcade-Games/neon-bounce.html)**
-- **[Void Hunter](https://argha2007.github.io/Zentrum-Arcade-Games/void-hunter.html)**
+---
 
-> 🚀 More games coming soon!
+## ✨ Platform Features
 
-## 💻 Run Locally
+- 🎮 Multiple arcade games in one platform.
+- 🏆 Score and high-score tracking.
+- ⚙️ Customizable game settings.
+- 🎨 Unique themes and gameplay experiences.
+- 🖥️ Keyboard and mouse support.
+- 📱 Touchscreen support.
+- 🌐 Play directly in your browser.
+- 🚀 Continuously expanding game collection.
 
-Download the project files and keep them together in the same folder.
+## 🛠️ Technologies Used
 
-Then open `index.html` in a modern web browser.
+| Technology | Purpose |
+|---|---|
+| HTML5 | Game structure |
+| CSS3 | Styling and animations |
+| JavaScript | Game logic |
+| Canvas API | Game rendering |
 
-No installation required.
+## 🎯 Controls
+
+| Action | Controls |
+|---|---|
+| Move | Mouse / WASD / Arrow Keys |
+| Launch | Click / Space |
+| Pause | P / Esc |
+| Touch | Drag to move |
+
+*Controls may vary depending on the game.*
 
 ## 📁 Project Structure
 
 ```text
 Zentrum-Arcade-Games/
+│
+├── assets/
+│   └── game-logo.png
 │
 ├── index.html
 ├── neon-bounce.html
@@ -93,35 +117,50 @@ Zentrum-Arcade-Games/
 └── README.md
 ```
 
-## 🗺️ Future Plans
+## 💻 Run Locally
+
+1. Download the project files.
+2. Keep the HTML files in the same folder.
+3. Open `index.html` in your browser.
+4. Choose your favorite game and start playing!
+
+## 🆕 Future Plans
 
 - Add more original arcade games.
-- Expand the game collection.
 - Introduce new gameplay mechanics.
-- Improve existing games and interfaces.
+- Improve existing games.
 - Add more customization options.
-- Continue developing the Zentrum gaming experience.
+- Expand the Zentrum gaming collection.
+- Improve the overall gaming experience.
 
-## 🤝 Feedback & Suggestions
+**🚀 More games coming soon!**
 
-Found a bug or have an idea for a new game?
-
-Suggestions, feedback and improvement ideas are always welcome.
-
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **Argha Ghosh**
 
-CSE Student at United International University (UIU), Bangladesh.
+BSCSE Student · Game Developer
 
-- **Studio:** Zentrum
-- **GitHub:** [@argha2007](https://github.com/argha2007)
-- **Repository:** [Zentrum-Arcade-Games](https://github.com/argha2007/Zentrum-Arcade-Games)
+- GitHub: [@argha2007](https://github.com/argha2007)
+- Project: [Zentrum Arcade Games](https://github.com/argha2007/Zentrum-Arcade-Games)
+
+Zentrum is a personal game development project exploring creativity, programming, game logic, and interactive design.
 
 ---
 
-⭐ If you enjoy the games, consider starring the repository!
+## ⭐ Support the Project
+
+If you enjoy Zentrum:
+
+- ⭐ Star this repository.
+- 🎮 Try the available games.
+- 💡 Share your suggestions.
+- 🚀 Stay tuned for upcoming releases.
 
 <p align="center">
-  **MADE WITH PASSION BY ZENTRUM**
+  <strong>MADE WITH ❤️ BY ARGHA GHOSH</strong>
+</p>
+
+<p align="center">
+  <strong>WELCOME TO ZENTRUM!</strong>
 </p>
