@@ -1,7 +1,7 @@
 # 🎮 Zentrum — Arcade Gaming Platform
 
 <p align="center">
-  <img src="Assets/zentrum-arcade-machine" alt="Zentrum Arcade Games Logo" width="220">
+  <img src="Assets/zentrum-arcade-machine.png" alt="Zentrum Arcade Games Logo" width="220">
 </p>
 
 <p align="center">
