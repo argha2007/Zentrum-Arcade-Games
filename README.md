@@ -1,37 +1,91 @@
 # 🎮 Zentrum — Arcade Games
 
-A collection of browser-based arcade games built with HTML, CSS, and JavaScript. Play, compete for high scores, and enjoy a futuristic arcade experience.
+**Made by Zentrum Development Studio**
 
-<p align="center">
-  <a href="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/">
-    <img src="https://img.shields.io/badge/▶_PLAY_NOW-00D9FF?style=for-the-badge&logoColor=white" alt="Play Now"/>
-  </a>
-</p>
+*One platform. Multiple games. Endless challenges.*
 
-## 🕹️ Games
+A browser-based arcade gaming platform by Zentrum featuring original games, interactive gameplay, customizable settings and high-score challenges. Built with HTML, CSS and JavaScript.
 
-### 1. Neon Bounce
-Break energy bricks, collect power-ups, and chase your highest score.
+## 🏠 Home Page
 
-- Multiple ball styles
-- Different difficulty levels
-- Customizable arena themes
-- Power-ups and score tracking
-- Keyboard, mouse, and touch controls
+- A central arcade homepage featuring all available games.
+- Individual game cards with descriptions and Play buttons.
+- Easy navigation between games.
+- A clean, modern gaming interface.
+- More games can be added as the arcade grows.
 
-### 2. Void Hunter
-Explore the void, collect glowing green cores, build combos, and dodge dangerous hazards.
+## 🧱 Neon Bounce
 
-- Multiple ship options
-- Adjustable ship speed
-- Combo and score system
-- Shield power-ups
-- Keyboard, mouse, and touch controls
+Break the bricks. Catch power-ups. Beat your high score.
 
-## 📂 Project Structure
+- Classic brick-breaking arcade gameplay.
+- Multiple ball styles and arena themes.
+- Five starting level options.
+- Three difficulty settings.
+- Falling power-ups and score tracking.
+- Sound and visual settings.
+- Mouse, keyboard and touch controls.
+
+## 🌌 Void Hunter
+
+Collect glowing green cores, build combos and survive the void.
+
+- Fast-paced arcade survival gameplay.
+- Multiple ship options.
+- Adjustable ship speed.
+- Combo and score system.
+- Green core collection and gold hazards.
+- Shield power-ups.
+- Sound and glow effect settings.
+- Keyboard, mouse and touch controls.
+
+## ✨ What's New
+
+### Across the Arcade
+
+- Zentrum branding and unified arcade identity.
+- Dedicated homepage for game selection.
+- Individual HTML files for each game.
+- Responsive interface for different screen sizes.
+- Independent gameplay experiences.
+- More games planned for future releases.
+
+### Neon Bounce
+
+- Customizable ball styles.
+- Multiple arena themes.
+- Adjustable difficulty and starting levels.
+- Power-ups and high-score tracking.
+- Dedicated settings menu.
+
+### Void Hunter
+
+- Ship selection and speed customization.
+- Combo-based scoring.
+- Green core collection mechanics.
+- Gold hazard avoidance.
+- Dedicated settings menu.
+
+## 🚀 Play Online
+
+- **[Zentrum Arcade — Homepage](https://argha2007.github.io/Zentrum-Arcade-Games/)**
+- **[Neon Bounce](https://argha2007.github.io/Zentrum-Arcade-Games/neon-bounce.html)**
+- **[Void Hunter](https://argha2007.github.io/Zentrum-Arcade-Games/void-hunter.html)**
+
+> 🚀 More games coming soon!
+
+## 💻 Run Locally
+
+Download the project files and keep them together in the same folder.
+
+Then open `index.html` in a modern web browser.
+
+No installation required.
+
+## 📁 Project Structure
 
 ```text
-zentrum-arcade/
+Zentrum-Arcade-Games/
 │
 ├── index.html
 ├── neon-bounce.html
@@ -39,41 +93,35 @@ zentrum-arcade/
 └── README.md
 ```
 
-## 🎯 Controls
+## 🗺️ Future Plans
 
-| Action | Controls |
-|---|---|
-| Move | Mouse / WASD / Arrow Keys |
-| Launch | Click / Space |
-| Pause | P / Esc |
-| Touch | Drag to move |
+- Add more original arcade games.
+- Expand the game collection.
+- Introduce new gameplay mechanics.
+- Improve existing games and interfaces.
+- Add more customization options.
+- Continue developing the Zentrum gaming experience.
 
-*Controls may vary between games.*
+## 🤝 Feedback & Suggestions
 
-## 🛠️ Technologies Used
+Found a bug or have an idea for a new game?
 
-- HTML5
-- CSS3
-- JavaScript
-- Canvas API
+Suggestions, feedback and improvement ideas are always welcome.
 
-## 💻 Run Locally
-
-1. Download the project files.
-2. Keep all three HTML files in the same folder.
-3. Open `index.html` in your browser.
-4. Choose a game and enjoy!
-
-## 👨‍💻 Developer
+## 👨‍💻 Author
 
 **Argha Ghosh**
 
-BSCSE Student · Game Developer
+CSE Student at United International University (UIU), Bangladesh.
 
-Built as a personal game development project exploring programming, game logic, and interactive design.
+- **Studio:** Zentrum
+- **GitHub:** [@argha2007](https://github.com/argha2007)
+- **Repository:** [Zentrum-Arcade-Games](https://github.com/argha2007/Zentrum-Arcade-Games)
 
 ---
 
-⭐ If you enjoy these games, consider starring this repository!
+⭐ If you enjoy the games, consider starring the repository!
 
-**Made with passion for gaming and coding.**
+<p align="center">
+  **MADE WITH PASSION BY ZENTRUM**
+</p>
